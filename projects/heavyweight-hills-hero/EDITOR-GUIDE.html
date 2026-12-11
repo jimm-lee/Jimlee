@@ -1,0 +1,235 @@
+<title>Heavyweight Hills editing guide</title>
+<meta name="claude:search" content="An editing style guide for the Heavyweight Hills Movember videos, written for a video editor. It sets out the vertical format, caption style, colour grade, pacing, transitions, voice-over handling and end card, with an annotated phone-frame diagram and a delivery checklist. Similar to a brand style guide or an edit bible.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Great+Vibes&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a reference document an editor keeps open while cutting
+   IDEA the edit bible: one annotated frame of the finished look, then the rules section by section
+   PICTURE a 9:16 phone frame showing the caption row, the script line, the highlight, the safe line and the QR card
+   COLOUR white ground, near-black ink, brand green #75FF78 as fills only, deep green #1b7a2c for text accents
+   TYPE Bebas Neue (the captions' own face) for headings + Hanken Grotesk for text
+   LAYOUT laptop: title and summary left, the frame right; phone: title, frame, then sections in one column */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121413);--ink:light-dark(#141614,#eceeec);--mute:light-dark(#5b605c,#a3a9a4);--rule:light-dark(#dfe3df,#2c302d);--panel:light-dark(#f3f5f3,#1b1e1c);--g:#75ff78;--gd:light-dark(#1b7a2c,#8dff90)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;letter-spacing:.01em;line-height:1.02;margin:0}
+h1{font-size:clamp(44px,6vw,72px)}
+h2{font-size:clamp(30px,3.4vw,40px);margin-bottom:14px}
+h3{font-size:17px;margin:20px 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.lede{font-size:19px;max-width:52ch}
+.first{display:grid;gap:clamp(24px,4vw,56px);grid-template-columns:minmax(0,1fr)}
+@media(min-width:880px){.first{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center}}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:10px;margin-top:22px}
+.fact{background:var(--panel);border-radius:10px;padding:12px 14px}
+.fact b{display:block;font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:30px;line-height:1}
+.fact span{font-size:14px;color:var(--mute)}
+.shot{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:22px;align-items:center}
+@media(max-width:640px){.shot{grid-template-columns:minmax(0,1fr);justify-items:center}}
+.phone{position:relative;width:100%;max-width:300px;aspect-ratio:9/16;border-radius:26px;overflow:hidden;border:6px solid #0c0d0c;background:linear-gradient(180deg,#123a44 0%,#2e5560 30%,#c9873a 62%,#f2b45a 70%,#3b2b1d 74%,#141210 100%);box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.phone .sun{position:absolute;left:58%;top:60%;width:22%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff6d8 0 35%,rgba(255,214,140,.55) 55%,rgba(255,200,120,0) 72%);transform:translate(-50%,-50%)}
+.phone .hill{position:absolute;inset:auto -10% 0 -10%;height:30%;background:#171a16;border-radius:60% 60% 0 0/40% 40% 0 0}
+.phone .vig{position:absolute;inset:0;box-shadow:inset 0 0 60px rgba(0,0,0,.55)}
+.cap{position:absolute;left:0;right:0;top:27%;text-align:center;font-family:"Bebas Neue",sans-serif;color:#fff;font-size:clamp(22px,7.4vw,31px);line-height:.95;letter-spacing:.035em;text-shadow:2px 3px 0 rgba(0,0,0,.3)}
+.cap .hl{background:var(--g);border-radius:.14em;padding:0 .1em;box-shadow:2px 3px 0 rgba(0,0,0,.28)}
+.cap .scr{display:block;font-family:"Great Vibes",cursive;font-size:1.45em;letter-spacing:0;margin-top:-.1em;text-shadow:1px 2px 0 rgba(0,0,0,.5),0 0 8px rgba(0,0,0,.6)}
+.safe{position:absolute;left:0;right:0;top:75%;border-top:2px dashed rgba(255,255,255,.75)}
+.tag{position:absolute;right:6px;font:600 10px "Hanken Grotesk",sans-serif;color:#fff;background:rgba(0,0,0,.55);padding:2px 6px;border-radius:4px}
+.callouts{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.callouts li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start}
+.callouts i{font-style:normal;width:28px;height:28px;border-radius:50%;background:var(--g);color:#0c0d0c;display:grid;place-items:center;font-weight:700;font-size:14px}
+.callouts b{display:block}
+.rule{border-top:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+@media(min-width:820px){.cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+th{font-size:13px;color:var(--mute);font-weight:500}
+td:first-child{font-weight:700;white-space:nowrap}
+.num{font-variant-numeric:tabular-nums}
+ul.tight{margin:0 0 12px;padding-left:20px}
+ul.tight li{margin-bottom:6px}
+.do,.dont{border-radius:10px;padding:14px 16px}
+.do{background:color-mix(in srgb,var(--g) 18%,var(--bg))}
+.dont{background:var(--panel)}
+.do h3,.dont h3{margin-top:0}
+.timeline{display:grid;grid-template-columns:3fr 1.2fr 4fr 1.2fr 4fr 3fr;border-radius:8px;overflow:hidden;font-size:13px;margin:8px 0 6px}
+.timeline div{padding:10px 8px;color:#0c0d0c;background:#d9efd9;border-right:2px solid var(--bg)}
+.timeline .h{background:var(--g);font-weight:700}
+.timeline .e{background:#0c0d0c;color:#fff}
+.tl-axis{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
+.swatches{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 14px}
+.sw{display:flex;align-items:center;gap:8px;font-size:14px}
+.sw span{width:28px;height:28px;border-radius:6px;border:1px solid var(--rule)}
+code{font-size:14px;background:var(--panel);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+.check li{list-style:none;position:relative;padding-left:30px;margin-bottom:9px}
+.check li::before{content:"";position:absolute;left:0;top:3px;width:18px;height:18px;border:2px solid var(--gd);border-radius:4px}
+.check{padding:0;margin:0;columns:2 300px;column-gap:32px}
+.check li{break-inside:avoid}
+.foot{font-size:14px;color:var(--mute)}
+@media(max-width:600px){table{font-size:13px}th,td{padding:7px 5px}}
+</style>
+
+<section class="band">
+<div class="wrap first">
+<div>
+<h1>Heavyweight Hills editing guide</h1>
+<p class="lede" style="margin-top:14px">How James's Movember videos are cut: vertical, voice-led, captions that follow his voice word by word, one warm filmic grade, two clean hooks, and a QR card to finish. Everything below has been tested on the finished videos and signed off by James.</p>
+<p>If you only remember three things: <b>captions must be readable</b> (never shorter than 0.7 s), <b>transitions must come from the shots</b> (never stuck on), and <b>nothing goes over a face</b>.</p>
+<div class="facts">
+<div class="fact"><b>1080×1920</b><span>9:16 vertical, 30 fps</span></div>
+<div class="fact"><b>10–30 s</b><span>plus a 3 s QR card</span></div>
+<div class="fact"><b>−14 LUFS</b><span>voice mix, peak −1.5 dB</span></div>
+<div class="fact"><b>#75FF78</b><span>the one brand green</span></div>
+</div>
+</div>
+<div class="shot">
+<div class="phone" role="img" aria-label="A vertical frame showing the caption row in the upper third, a white Bebas word on a green highlight, a script word beneath it, and the dashed safe line at 75 per cent height">
+<div class="sun"></div><div class="hill"></div><div class="vig"></div>
+<div class="cap"><span class="hl">THE</span> HARDEST<span class="scr">hill.</span></div>
+<span class="tag" style="top:calc(27% - 20px)">y 520</span>
+<div class="safe"></div><span class="tag" style="top:calc(75% + 6px)">y 1440 · no text below</span>
+</div>
+<ol class="callouts">
+<li><i>1</i><div><b>Caption row</b>Upper third (y 520 of 1920). Move it up to y 300 if James's head sits high in the shot.</div></li>
+<li><i>2</i><div><b>Green under the spoken word</b>The highlight moves word by word with his voice.</div></li>
+<li><i>3</i><div><b>Script word underneath</b>One or two per video, only on the word that matters.</div></li>
+<li><i>4</i><div><b>Safe line</b>Nothing readable below y 1440: Instagram and TikTok cover it.</div></li>
+<li><i>5</i><div><b>The grade</b>Teal shadows, amber light, soft vignette, on every shot.</div></li>
+</ol>
+</div>
+</div>
+</section>
+
+<section class="band rule"><div class="wrap cols">
+<div>
+<h2>Captions follow the voice</h2>
+<p>Captions are the part James cares about most. They show the words he's saying, as he says them, in short phrases.</p>
+<ul class="tight">
+<li><b>Font:</b> Bebas Neue, white, all caps, about 124 px on a 1080 frame, letter spacing +3.5 %, a 3 px stroke in the same white to thicken it, and a soft drop shadow down-right.</li>
+<li><b>Phrases of 1–3 words, never more.</b> Group by meaning ("Just because I" / "haven't posted it," / "doesn't mean").</li>
+<li><b>Each phrase appears whole</b> as its first word is spoken (a quick ripple across the words, about 0.2 s), then stays until the next phrase is spoken.</li>
+<li><b>Minimum 0.7 s on screen.</b> If he speaks fast, use fuller phrases rather than shorter captions. Captions can trail the voice slightly, but by no more than 0.5 s.</li>
+<li><b>At a pause</b>, hold the last phrase about 1.1 s, then clear.</li>
+</ul>
+</div>
+<div>
+<h3 style="margin-top:0">The green highlight</h3>
+<p>A rounded green box (#75FF78) sits <b>behind</b> the word being spoken, centred on the letters, and moves word by word. The text stays white. Bring the box in only once its word is visible on screen: an empty green box flashing first looks like a mistake.</p>
+<h3>The script word</h3>
+<p><span style="font-family:'Great Vibes',cursive;font-size:30px;line-height:1">Great Vibes</span>, white, about 1.45× the caption size, on <b>its own line under the main caption</b>, tucked up close (like the "THE RIDING / <i>diaries</i>" reference). Give it a 1.5 px stroke and a dark edge so it reads on the green.</p>
+<p><b>Use it once or twice per video, on the turn or the payoff</b> (<i>someone</i>, <i>promise</i>, <i>nobody</i>, <i>remember</i>). If every line has a script word, none of them matter.</p>
+</div>
+</div></section>
+
+<section class="band rule"><div class="wrap">
+<h2>Shape of a video</h2>
+<p>Every video has a visual hook at the start and a second one where the story turns, then the closing line and the QR card. This is the 16 s "Not the weight" cut:</p>
+<div class="scroll"><div style="min-width:560px">
+<div class="timeline"><div class="h">Hook 1 + line 1</div><div>flow</div><div>line 1 lands</div><div class="h">Hook 2</div><div>line 2 + payoff</div><div class="e">QR card</div></div>
+<div class="tl-axis num"><span>0 s</span><span>4</span><span>8</span><span>13</span><span>16 s</span></div>
+</div></div>
+<div class="cols" style="margin-top:18px">
+<div>
+<h3>Pacing and flow</h3>
+<ul class="tight">
+<li><b>Soft dissolves</b> (0.35–0.45 s) between shots in the graded edits, not hard cuts.</li>
+<li><b>Follow an arc of light</b>: golden day → sunset → night (the hard part) → back into light (who he does it for).</li>
+<li><b>Cut on the words</b>: change shot as a new phrase starts; land key images on key words ("vest" on the vest, "visible" when the vest fills the frame).</li>
+<li><b>Real speed.</b> No slow motion unless James asks.</li>
+</ul>
+</div>
+<div>
+<h3>Picking shots</h3>
+<ul class="tight">
+<li><b>Never put a caption over a face.</b> Move the caption up, or swap the shot.</li>
+<li><b>Check every caption reads on its background</b>: white on a bright sky or pale concrete needs a soft dark glow behind the letters.</li>
+<li><b>Don't use the summit-bin tapping clips</b> (IMG_3307, 3353, 3460, 3532, 3569): James finds them distracting.</li>
+<li><b>Vest shots</b> for training lines; sunsets, empty paths and night shadows for the reflective lines.</li>
+<li>Trim selfies before the camera swings away or drops to the grass.</li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section class="band rule"><div class="wrap">
+<h2>Transitions: motivated, never stuck on</h2>
+<p>Two per video. Pick each one from what the two shots already share, so the change feels natural. James rejected spin-ins, grid pops, split screens and zoom punches as tacky; don't reuse them.</p>
+<div class="scroll"><table>
+<thead><tr><th>Transition</th><th>What it does</th><th>Use it when</th><th class="num">Length</th></tr></thead>
+<tbody>
+<tr><td>Sun glow</td><td>The sun's light swells from where the sun sits until it fills the frame; the next shot comes up out of the light.</td><td>A sunset going into night or into a new scene. Never a hard circle: it reads as a dark hole.</td><td class="num">1.0 s</td></tr>
+<tr><td>Letterbox open</td><td>Black bars open from a thin slit to the full frame.</td><td>The very first shot, as a film-style opening.</td><td class="num">1.3 s</td></tr>
+<tr><td>Bloom dissolve</td><td>The next shot fades in from slightly over-exposed.</td><td>Bright to dark: sky into night, sun through trees into a shadow.</td><td class="num">0.9 s</td></tr>
+<tr><td>Nested frame</td><td>The next shot appears as a small rounded window and grows to fill the frame.</td><td>Continuing movement: the stairs, then feet climbing them; feet in the dark, then feet in daylight.</td><td class="num">0.9 s</td></tr>
+<tr><td>Freeze card</td><td>The moment freezes into a white-bordered photo (about 26 px border), tilts a few degrees, holds, snaps back.</td><td>A smile or peak moment worth keeping ("I'm grand").</td><td class="num">0.9 s</td></tr>
+<tr><td>Film strip</td><td>Frames from different days scroll up, slow, and the last opens into the shot.</td><td>"Every day", "one missed day": many days into one.</td><td class="num">1.6–2.0 s</td></tr>
+<tr><td>Blinds</td><td>Seven vertical strips of the next shot slide up, staggered.</td><td>Vertical lines into vertical lines (bridge railings into stairs).</td><td class="num">0.8 s</td></tr>
+<tr><td>Match cut</td><td>A straight cut between shots that share a shape or motion.</td><td>Sun to sun, feet to feet, path to path. Free and always clean.</td><td class="num">cut</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band rule"><div class="wrap cols">
+<div>
+<h2>One colour grade</h2>
+<p>Every shot in a video gets the same look, so day, sunset and night feel like one film. Starting values (DaVinci or Premiere Lumetri):</p>
+<div class="swatches">
+<div class="sw"><span style="background:#1d4a52"></span>teal shadows</div>
+<div class="sw"><span style="background:#e3a04a"></span>amber highlights</div>
+<div class="sw"><span style="background:#6e7a3e"></span>greens to olive</div>
+</div>
+<div class="scroll"><table>
+<tbody>
+<tr><td>Curve</td><td class="num">Soft S: lift blacks to about 4 %, pull the low mids down slightly, lift the upper mids, roll highlights off to about 96 %</td></tr>
+<tr><td>Shadows</td><td class="num">Red −10, blue +12 (towards teal)</td></tr>
+<tr><td>Highlights</td><td class="num">Red +10, blue −10 (towards amber)</td></tr>
+<tr><td>Greens</td><td class="num">Hue −18°, saturation −35 % (bright grass to olive)</td></tr>
+<tr><td>Overall</td><td class="num">Saturation 92 %, contrast +4 %, soft vignette</td></tr>
+<tr><td>Night shots</td><td class="num">Lift gamma about +12 % before the look so they sit with the sunsets</td></tr>
+</tbody></table></div>
+<p style="margin-top:12px">iPhone HDR (HLG) clips are converted to SDR first, with no other correction. Older lifestyle edits stay ungraded; the graded look is for the campaign videos.</p>
+</div>
+<div>
+<h2>Voice-over</h2>
+<ul class="tight">
+<li><b>Cut the best take of each line</b> across his voice memos; tighten long pauses to about 0.3–0.6 s.</li>
+<li><b>Breaths between words down about 24 dB</b> (not cut to silence); <b>hiss removed</b> with a noise print from the gaps, gently, so soft consonants survive.</li>
+<li><b>Clarity:</b> high-pass at 85 Hz, −2.5 dB at 250 Hz, +3 dB at 3.8 kHz, light de-ess, 2.5:1 compression.</li>
+<li><b>Mix:</b> voice at −14 LUFS, true peak −1.5 dB. James adds music himself; keep it ducked under the voice.</li>
+<li>Read the words back after any cleanup: if a word sounds clipped, ease the noise reduction off.</li>
+</ul>
+<h2 style="margin-top:26px">The ending</h2>
+<ul class="tight">
+<li><b>Closing line:</b> "Go on, / look after <i>yourself</i>", two stacked rows (spoken by James where he recorded it).</li>
+<li><b>QR card, 3 s:</b> HEAVYWEIGHT HILLS / Sponsor my <i>summit</i> / QR code on a white rounded card / SCAN TO DONATE / movember.com/m/15440871.</li>
+<li>The QR card sits over the <b>last shot of the video, blurred and darkened</b>, so the ending flows.</li>
+<li><b>Scan the QR on the final export</b>: it must open movember.com/m/15440871.</li>
+</ul>
+</div>
+</div></section>
+
+<section class="band rule"><div class="wrap">
+<h2>Before you send a video</h2>
+<ul class="check">
+<li>1080×1920, 30 fps, H.264, AAC audio</li>
+<li>Hook in the first second; second hook where the story turns</li>
+<li>No caption under 0.7 s; no more than 3 words per caption</li>
+<li>Highlight never shows before its word</li>
+<li>Script on one or two words only</li>
+<li>No caption over a face; nothing readable below y 1440</li>
+<li>Every caption readable on its background</li>
+<li>One grade across every shot</li>
+<li>Transitions motivated by the shots; no spins, grids, splits or zoom punches</li>
+<li>No summit-bin tapping clips</li>
+<li>Voice −14 LUFS, peak −1.5 dB, breaths down</li>
+<li>No flash frames or frozen stretches</li>
+<li>QR scans to movember.com/m/15440871</li>
+<li>File named <code>Heavyweight-Hills-&lt;Name&gt;.mp4</code></li>
+</ul>
+<p class="foot" style="margin-top:18px">Source: James's approved style notes and the finished videos in the <code>jimm-lee/Jimlee</code> repository (<code>projects/heavyweight-hills-hero/</code>), November–December 2026. Fonts: Bebas Neue and Great Vibes (both free, SIL Open Font Licence). Map shots use OpenStreetMap data and must keep the "© OpenStreetMap contributors" credit.</p>
+</div></section>
