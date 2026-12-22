@@ -22,7 +22,7 @@ Seneca, Epictetus and Marcus Aurelius are Roman Stoics, not founders.
 - **Part ways:** King trusts the breakthrough. The Stoics trust the Tuesday.
 - **In real life:** Cleanthes drew water in gardens at night to pay his way and studied by day (7.168). Pick one thing small enough to do on a bad day, and do it for 30.
 
-> Zeno lost everything in a shipwreck, walked into a bookshop, and started Stoicism.
+> The story goes that Zeno lost his cargo in a shipwreck, walked into a bookshop, and ended up starting Stoicism.
 > Great story. But that's not the bit that made him.
 > He's meant to have said, "Well-being is attained by little and little."
 > Little and little.
