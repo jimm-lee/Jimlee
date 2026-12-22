@@ -72,6 +72,39 @@ least of all in paid posts. Say "I went down a rabbit hole reading a New Zealand
 - "We need the sound of silence and to hear the chirping of small grasshoppers in the bushes in the evening and lie in the long grass in the moonlight."
 - "Technology needs to be a servant not an insidious master."
 
+## More short quotes, checked word for word
+
+All Chris King. Where a line is part of a longer sentence, it's marked *(part)*.
+
+**Living**
+
+- "Be vulnerable, be mortal, in pain if you are, but live reality to the full."
+- "You can't take it with you when you go, so give yourself back" *(part)*
+- "The meaning and purpose is what we choose to do about it."
+- "Every night I go to sleep is a little death, from which I am reborn, but I don't want to be stuck in groundhog day forever."
+- "Like it or lump it we are all mortal biological beings."
+- "Mundane lives are not boring, they are “of the universe”" *(part)*
+
+**People**
+
+- "We are not ships passing in the night."
+- "We are born to love and be loved" *(part)*
+- "We are just gullible fools who have to learn to stand and face the vagaries of fate within ourselves."
+- "although we are also fallible sentient beings with moods like tropical storms." *(part)*
+
+**Wild and funny**
+
+- "Privacy is essential to be whole."
+- "We don’t need to be indexed by mass surveillance to be alive and to exist."
+- "I'm trying to stay alive long enough to chill the apocalypse out and heal the world, but I'm 81 and they aren't stopping to listen."
+- "So I am trying to stay healthy!"
+
+**Responsibility**
+
+- "Anything less is a cop out."
+- "The buck stops right here."
+- "It won't be easy but we can do this thing."
+
 ## Left out on purpose
 
 - Quantum consciousness, precognitive dreams and "consciousness collapses the wave function": his own theory, not settled science.
