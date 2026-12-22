@@ -1,6 +1,6 @@
 # Hooks to record: built for people who don't follow James yet
 
-Second version, December 2026. Follows [`DIRECTION.md`](DIRECTION.md). Fill every [bracket] with something true, or skip the hook.
+Second version, December 2026. Follows [`DIRECTION.md`](DIRECTION.md). Fill every [bracket] with something true, or skip the hook. Full scripts: [`SCRIPTS.md`](SCRIPTS.md).
 
 ## What the list is built on
 
@@ -22,7 +22,7 @@ Nothing guarantees a viral post. The order below is a judgement against three te
 | 1 | "Moving to New Zealand cost me [$X]. The flight was the cheap part." | THE FLIGHT WAS THE CHEAP PART | Cash or receipts hitting a table | The cost you didn't see coming | The friend who keeps saying they'll move |
 | 2 | "In Ireland, 'I will, yeah' means no. In New Zealand, they wait for you." | "I WILL, YEAH" MEANS NO | Straight to camera, deadpan | The best of three phrases | Every Irish person abroad |
 | 3 | "Text one mate this: 'How are you, really?' Then don't fill the silence." | TEXT ONE MATE THIS | The message being typed | What to say when he answers "grand" | The mate they're thinking of |
-| 4 | "Eleven ice bath trials. No lift in mood. So why do I keep getting in?" | 11 TRIALS. NO LIFT IN MOOD. | Your face as you hit the water | The odd stress result, then your own reason | The friend with the ice bath |
+| 4 | "Researchers pooled eleven ice bath trials. No lift in mood. So why do I keep getting in?" | 11 TRIALS. NO LIFT IN MOOD. | Your face as you hit the water | The odd stress result, then your own reason | The friend with the ice bath |
 | 5 | "Making friends at [age] is harder than moving country. This is what worked." | MAKING FRIENDS IS HARDER THAN MOVING | You alone at a table for two | The one thing that worked | A friend who has just moved |
 | 6 | "[$X]. One Saturday. If I run out, I walk home." | [$X]. ONE SATURDAY. | The cash in your hand, car door shutting | Whether you made it, with a running total on screen | Whoever they'd do it with |
 | 7 | "Skip [famous spot]. Drive [time] further." | SKIP [FAMOUS SPOT] | The crowded spot, hard cut to the empty one | The best view, then the catch | Their travel group chat |
