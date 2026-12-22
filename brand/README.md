@@ -1,5 +1,7 @@
 # House style (videos)
 
+> What to make and why (positioning, pillars, content rules): [`DIRECTION.md`](DIRECTION.md). This file covers how it looks.
+
 Use this for every video from now on, so they look designed rather than template-made.
 
 | Element | Spec |
