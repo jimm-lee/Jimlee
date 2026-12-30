@@ -50,6 +50,23 @@ Verified readable over grass, bright overcast sky and night street footage (Heav
 > any font file against it. No exact match exists in Google Fonts; the closest free relatives are Averia Libre
 > and Arima.
 
+## Images (still posts and carousels, from 31 December 2026)
+
+James's own lettering replaces Merienda on images. Videos keep the styles above until James says otherwise.
+
+| Element | Spec |
+|---|---|
+| Titles, big numbers | James's loose hand-drawn capitals (`master-editor` skill, `hand_title.py`), flat lime **#E6FF3C**, no shadow |
+| Sentences | **JimLee Hand**, white, thickened slightly, lime on one or two key words |
+| Ground, shading, shadows | **Phthalo green #123524** and darker shades of the same hue. Too dark for lettering on photos |
+| Small print, labels, links | Outfit 500-600, 30 px or larger |
+| Accents | JimLee Doodles, at most two a slide |
+
+Rules: one shared centre line; darken only the end of the photo with words on it; eased gradients; shadows tinted green, not black;
+quote marks hang outside the line; no thin small text; in JimLee Hand capitals, switch off the joined LL (it reads "dd").
+Build with `projects/carousels`. The font and doodles stay out of this public repository.
+Heavyweight Hills' own brand posts keep that brand's design system.
+
 ## Reels / Shorts / TikTok rules (1080×1920)
 
 Distilled from a 2026 Instagram Reels captioning guide (from a captioning-tool vendor). The safe-zone figures are
